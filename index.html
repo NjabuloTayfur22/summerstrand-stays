@@ -8,12 +8,13 @@
 <meta name="description" content="Four guest houses in Summerstrand, Gqeberha. Stay this November, December and January from R1,000 a week or R3,500 a month. Call 068 483 9679 to book.">
 <meta property="og:title" content="Summerstrand Stays · Summer 2026/27">
 <meta property="og:description" content="Four guest houses in Summerstrand. R1,000/week · R3,500/month. Call 068 483 9679 to book.">
-<meta property="og:image" content="img/admiralty-23/01.jpg">
-<link rel="icon" href="img/admiralty-23/01-s.jpg">
+<meta property="og:image" content="https://summerstrand-stays.onrender.com/img/cards/1-summer-rooms.jpg">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Inter:wght@400;500;600;700;800&family=Syne:wght@800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="cards.css">
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -83,6 +84,18 @@
     <div class="ticker-row rev" data-speed="-1"><div class="ticker-track">
       <span class="o">Secure parking</span><b><svg class="sun-ico" viewBox="0 0 40 40" aria-hidden="true"><use href="#sun-ico"/></svg></b><span>Full kitchens</span><b><svg class="sun-ico" viewBox="0 0 40 40" aria-hidden="true"><use href="#sun-ico"/></svg></b><span class="o">Gqeberha</span><b><svg class="sun-ico" viewBox="0 0 40 40" aria-hidden="true"><use href="#sun-ico"/></svg></b><span>4 homes</span><b><svg class="sun-ico" viewBox="0 0 40 40" aria-hidden="true"><use href="#sun-ico"/></svg></b>
     </div></div>
+  </section>
+
+  <!-- IPHONE PICTURES (built by cards.js) -->
+  <section class="section pics" id="pictures">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quick look</span>
+        <h2 class="reveal-up">Your stay, <em>in pictures.</em></h2>
+        <p class="reveal-up">The price, the four houses and how to book. Find the one you like, then tap to see its rooms.</p>
+      </div>
+      <div class="pics-grid" id="pic-grid"></div>
+    </div>
   </section>
 
   <!-- STATEMENT -->
@@ -358,7 +371,7 @@
   <div class="foot-giant" aria-hidden="true">Summerstrand</div>
   <div class="wrap foot-base">
     <span>© <span id="yr"></span> Summerstrand Stays</span>
-    <a class="credit" href="#top"><span>Designed & built by</span><b>Njabulisto Digitals</b></a>
+    <a class="credit" href="#top" aria-label="Designed and built by Njabulisto Digitals"><span>Designed & built by</span><span data-nj-logo></span></a>
   </div>
 </footer>
 
@@ -400,6 +413,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="config.js"></script>
+<script src="cards.js"></script>
 <script src="app.js"></script>
 <script src="fun.js"></script>
 </body>
