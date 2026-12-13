@@ -22,5 +22,5 @@ window.SITE_CONFIG = {
   prices: { weekly: 1000, monthly: 3500 },
 
   // Booking window (YYYY-MM-DD)
-  season: { start: "2026-11-01", end: "2027-01-31" },
+  season: { start: "2026-12-01", end: "2027-01-31" },
 };
