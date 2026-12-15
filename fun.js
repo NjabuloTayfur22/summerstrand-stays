@@ -140,6 +140,10 @@
     G.from(word, { yPercent: 100, opacity: 0, duration: 1, ease: "expo.out", stagger: 0.04, scrollTrigger: { trigger: giant, start: "top 95%" } });
   }
 
+  /* ---------- 10. logo spins faster when you scroll ---------- */
+  const badges = $$(".nav .logo-badge");
+  ST.create({ onUpdate: (self) => { const v = Math.min(Math.abs(self.getVelocity()) / 60, 40); badges.forEach((b) => G.to(b, { rotate: "+=" + v, duration: 0.4, overwrite: "auto" })); } });
+
   /* ---------- 11. confetti ---------- */
   const cv = document.createElement("canvas");
   cv.className = "confetti";

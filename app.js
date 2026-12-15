@@ -75,8 +75,16 @@
   const waUrl = (text) => `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(text)}`;
 
   /* ---------- logo ---------- */
-  const badgeHTML = window.SS_BRAND.ssMark;
-  $$("[data-logo]").forEach((el) => { el.innerHTML = `<span class="logo-badge">${badgeHTML}</span><span class="logo-word"><b>summerstrand<i>.</i></b><em>Stays</em></span>`; });
+  const badgeHTML = `<span class="logo-inner">
+      <img src="img/admiralty-23/01-s.jpg" alt=""><img src="img/tilbury-4/01-s.jpg" alt=""><img src="img/bradley-6/01-s.jpg" alt=""><img src="img/admiralty-31/13-s.jpg" alt="">
+      <svg viewBox="0 0 46 46" aria-hidden="true">
+        <defs><linearGradient id="lg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b2c" stop-opacity=".05"/><stop offset="1" stop-color="#ff4f6d" stop-opacity=".55"/></linearGradient></defs>
+        <rect width="46" height="46" fill="url(#lg-sky)"/>
+        <circle class="logo-sun" cx="23" cy="22" r="7" fill="#ffb547" stroke="#fff" stroke-width="1.2"/>
+        <g class="logo-wave"><path d="M0 30 q5.75 -4 11.5 0 t11.5 0 t11.5 0 t11.5 0 t11.5 0 t11.5 0 V46 H0Z" fill="#0d1b2a" fill-opacity=".85"/></g>
+        <g class="logo-wave w2"><path d="M0 35 q5.75 -3 11.5 0 t11.5 0 t11.5 0 t11.5 0 t11.5 0 t11.5 0 V46 H0Z" fill="#49c5d1" fill-opacity=".9"/></g>
+      </svg></span>`;
+  $$("[data-logo]").forEach((el) => { el.innerHTML = `<span class="logo-badge">${badgeHTML}</span><span class="logo-word"><b>Summerstrand</b><em>Stays</em></span>`; });
   $$("[data-badge]").forEach((el) => { el.innerHTML = badgeHTML; });
 
   /* ---------- slideshow helper ---------- */
